@@ -2,7 +2,7 @@
   "name": "djvu_rs",
   "package": "djvu-rs",
   "version": "1.0.0",
-  "title": "مكتبة djvu_rs — مكتبة djvu_rs للغة APL للغة APL",
+  "title": "مكتبة djvu_rs للغة APL",
   "description": "مكتبة djvu_rs للغة APL. كلمات عربية للغة APL تلف حزمة djvu_rs.",
   "entry": "djvu_rs_funcs.py",
   "license": "PSF-2.0",
