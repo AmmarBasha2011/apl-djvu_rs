@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة djvu_rs للغة APL
 
 مكتبة djvu_rs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `djvu_rs`.
